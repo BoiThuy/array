@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bài tập Mảng - JavaScript</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #ffe4ec;
+      color: #4a4a4a;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff0f6;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255, 105, 180, 0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #d63384;
+    }
+
+    input[type="number"], input[type="text"] {
+      width: 60%;
+      padding: 10px;
+      border: 2px solid #f78fb3;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background-color: #f368e0;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      margin: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #ee5253;
+    }
+
+    .output {
+      background-color: #fff;
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: 10px;
+      min-height: 40px;
+      border: 2px dashed #f368e0;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .small-input {
+      width: 45px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Xử Lý Mảng - JavaScript</h1>
+
+    <input type="number" id="inputNumber" placeholder="Nhập số nguyên..." />
+    <button onclick="themSo()">Thêm số</button>
+
+    <div class="output" id="mangHienTai">Mảng: []</div>
+
+    <div class="btn-group">
+      <button onclick="tongSoDuong()">1. Tổng số dương</button>
+      <button onclick="demSoDuong()">2. Đếm số dương</button>
+      <button onclick="timSoNhoNhat()">3. Số nhỏ nhất</button>
+      <button onclick="timSoDuongNhoNhat()">4. Dương nhỏ nhất</button>
+      <button onclick="timSoChanCuoi()">5. Chẵn cuối</button>
+      <button onclick="doiCho()">6. Đổi chỗ</button>
+      <button onclick="sapXepTangDan()">7. Sắp xếp</button>
+      <button onclick="timSoNguyenToDauTien()">8. SNT đầu tiên</button>
+      <button onclick="demSoNguyenTrongMangThuc()">9. Đếm số nguyên</button>
+      <button onclick="soSanhAmDuong()">10. So sánh âm/dương</button>
+    </div>
+
+    <div style="margin-top: 10px;">
+      Nhập mảng số thực (phân cách bằng dấu phẩy): 
+      <input type="text" id="inputMangThuc" placeholder="VD: 1.2, 3, 4.5" />
+    </div>
+
+    <div style="margin-top: 10px;">
+      Nhập vị trí cần đổi: 
+      <input type="number" id="viTri1" class="small-input" /> 
+      <input type="number" id="viTri2" class="small-input" />
+    </div>
+
+    <div class="output" id="ketQua">Kết quả: </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
